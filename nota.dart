@@ -1,0 +1,28 @@
+abstract class Nota {
+    double valor;
+    String descricao;
+    Nota(this.valor, this.descricao);
+
+    double get peso;
+    String get tipo;
+}
+
+class NotaProva extends Nota {
+    NotaProva(double valor, String descricao) : super(valor, descricao);
+
+    @override
+    double get peso => 2;
+
+    @override
+    String get tipo => 'Prova';
+}
+
+class NotaTrabalho extends Nota {
+    NotaTrabalho(double valor, String descricao) : super(valor, descricao);
+
+    @override
+    double get peso => 1;
+
+    @override
+    String get tipo => 'Trabalho';
+}
